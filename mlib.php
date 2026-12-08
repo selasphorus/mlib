@@ -29,7 +29,6 @@ if ( !function_exists( 'add_action' ) ) {
 }
 
 // Define our handy constants.
-define( 'MLIB_VERSION', '0.1.5' );
 define( 'MLIB_PLUGIN_DIR', __DIR__ );
 define( 'MLIB_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
 define( 'MLIB_PLUGIN_BLOCKS', MLIB_PLUGIN_DIR . '/blocks/' );
